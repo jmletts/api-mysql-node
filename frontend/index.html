@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión de Clientes</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>📋 Gestión de Clientes</h1>
+        
+        <div class="card">
+            <h2 style="margin-bottom: 20px; color: #667eea;">
+                <span id="form-title">➕ Agregar Cliente</span>
+            </h2>
+            
+            <div id="alert-container"></div>
+            
+            <form id="clienteForm">
+                <div class="form-group">
+                    <label for="nombre">Nombre Completo *</label>
+                    <input type="text" id="nombre" required placeholder="Ej: Juan Pérez">
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email *</label>
+                    <input type="email" id="email" required placeholder="Ej: juan@example.com">
+                </div>
+                
+                <div class="form-group">
+                    <label for="telefono">Teléfono</label>
+                    <input type="tel" id="telefono" placeholder="Ej: +51 999 999 999">
+                </div>
+                
+                <div class="form-group">
+                    <label for="direccion">Dirección</label>
+                    <input type="text" id="direccion" placeholder="Ej: Av. Principal 123">
+                </div>
+                
+                <div class="btn-container">
+                    <button type="submit" class="btn-primary" id="submitBtn">Guardar Cliente</button>
+                    <button type="button" class="btn-secondary" id="cancelBtn" style="display: none;">Cancelar</button>
+                </div>
+            </form>
+        </div>
+        
+        <div class="card">
+            <h2 style="margin-bottom: 20px; color: #667eea;">📊 Lista de Clientes</h2>
+            
+            <div class="table-container">
+                <table id="clientesTable">
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Nombre</th>
+                            <th>Email</th>
+                            <th>Teléfono</th>
+                            <th>Dirección</th>
+                            <th>Acciones</th>
+                        </tr>
+                    </thead>
+                    <tbody id="clientesBody">
+                        <!-- Los clientes se cargarán aquí -->
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
